@@ -1,10 +1,10 @@
 ## Functional Requirements
 
-1. Car should be able to go forward. 
+1. The SmartCar shall be able to go forward. 
 
-2. Sensors should be able to detect an obstacle in front.
+2. The sensors shall be able to detect an obstacle in front.
 
-3. Car should stop if the obstacle is in front of it.
+   2.1. The SmartCar shall stop if an obstacle is in front of it.
 
 
 
