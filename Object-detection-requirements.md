@@ -7,3 +7,7 @@
 3. The SmartCar shall be able to measure the distance between the SmartCar and an obstacle
 
 4. The SmartCar shall be able to stop before encountering an obstacle
+
+## Non-Functional Requirements
+
+1. The SmartCar shall stop **smoothly** before encountering an obstacle
