@@ -8,6 +8,8 @@
 
 4. The SmartCar shall be able to stop before encountering an obstacle
 
+   4.1. The SmartCar shall be able to stop at a safe distance of 30cm from the obstacle
+
 ## Non-Functional Requirements
 
 1. The SmartCar shall stop **smoothly** before encountering an obstacle
