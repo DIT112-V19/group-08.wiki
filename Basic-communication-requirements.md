@@ -7,5 +7,11 @@
 3.Car should stop if the obstacle is in front of it.
 
 ## Non-Functional Requirements
-
+```javascript
+function fancyAlert(arg) {
+  if(arg) {
+    $.facebox({div:'#foo'})
+  }
+}
+```
 
