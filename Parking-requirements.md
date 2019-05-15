@@ -11,4 +11,5 @@
 ## Non-Functional Requirements
 
 1. The SmartCar shall park smoothly.
+
 2. The SmartCar shall park precisely.
