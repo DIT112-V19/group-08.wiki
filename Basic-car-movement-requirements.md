@@ -12,7 +12,7 @@
 
 1.   The sensors shall be able to detect an obstacle in front.
 
-1. 6.1. The SmartCar shall stop if an obstacle is in front of it.
+      6.1. The SmartCar shall stop if an obstacle is in front of it.
 
 
 
