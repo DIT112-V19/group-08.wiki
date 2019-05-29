@@ -6,7 +6,7 @@
 
 1. The SmartCar shall avoid obstacles until different command is given.
 
-##  Non functional requirements
+##  Non-Functional requirements
 
 1. The SmartCar shall be precise when it comes to detecting obstacles in front of it.
 
