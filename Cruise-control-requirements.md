@@ -1,4 +1,4 @@
-# Functional requirements
+##  Functional requirements
 
 1. The SmartCar shall be able to detect an obstacle 30cm in front of it.
 
